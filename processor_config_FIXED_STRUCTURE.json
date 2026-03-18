@@ -1,0 +1,14 @@
+{
+  "mlflow": {
+    "MLFLOW_TRACKING_URI": "http://localhost:5000",
+    "S3_ENDPOINT_URL": "http://localhost:9000",
+    "MINIO_ACCESS_KEY_ID": "minio_access_key",
+    "MINIO_SECRET_ACCESS_KEY": "minio_secret_key",
+    "experiment_name": "PowerShell_Malicious_Detection_Combined",
+    "run_ids": {
+      "logistic_regression": "69d3f900a14548289e8ecf28963c7848",
+      "random_forest": "6c00a899562a4d53b308428b65a4bb25",
+      "svm": "5c5f9e247edb4b2ebe120d8328e6c032"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model_name": "Random Forest (FP Optimized)",
+  "best_params": {
+    "max_depth": 15,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 5,
+    "n_estimators": 50
+  },
+  "performance_metrics": {
+    "cv_score": 0.9202700743010522,
+    "test_accuracy": 0.8990147783251231,
+    "test_precision": 0.8634538152610441,
+    "test_recall": 0.9684684684684685,
+    "test_f1": 0.9129511677282378,
+    "test_auc": 0.9763635918527223
+  },
+  "feature_count": 2639,
+  "training_samples": 1624,
+  "test_samples": 406
+}

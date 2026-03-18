@@ -1,0 +1,15 @@
+{
+  "test_accuracy": 0.9709385421629347,
+  "cv_f1_score": 0.9701352332545339,
+  "test_precision": 0.9744318181818182,
+  "test_f1_score": 0.9712128362435111,
+  "training_samples": 8392.0,
+  "feature_count": 30000.0,
+  "false_positives": 27.0,
+  "test_recall": 0.9680150517403575,
+  "test_auc_roc": 0.9961803121492678,
+  "test_samples": 2099.0,
+  "true_negatives": 1009.0,
+  "false_negatives": 34.0,
+  "true_positives": 1029.0
+}

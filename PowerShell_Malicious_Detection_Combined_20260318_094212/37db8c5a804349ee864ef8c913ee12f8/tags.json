@@ -1,0 +1,16 @@
+{
+  "mlflow.user": "afaghih",
+  "mlflow.source.name": "/home/afaghih/Schreibtisch/Reps/python/anx-processors/python/venv/lib/python3.12/site-packages/ipykernel_launcher.py",
+  "mlflow.source.type": "LOCAL",
+  "mlflow.source.git.commit": "b30a9897357ab16a381ed6dffb1f1d73cdc31281",
+  "mlflow.runName": "PowerShell_SVM_FP_Optimized",
+  "mlflow.log-model.history": "[{\"run_id\": \"37db8c5a804349ee864ef8c913ee12f8\", \"artifact_path\": \"model\", \"utc_time_created\": \"2025-08-20 05:17:08.315398\", \"model_uuid\": \"0857716423be4b91856e6d6552aae936\", \"flavors\": {\"python_function\": {\"model_path\": \"model.pkl\", \"predict_fn\": \"predict\", \"loader_module\": \"mlflow.sklearn\", \"python_version\": \"3.12.3\", \"env\": \"conda.yaml\"}, \"sklearn\": {\"pickled_model\": \"model.pkl\", \"sklearn_version\": \"1.7.1\", \"serialization_format\": \"cloudpickle\", \"code\": null}}}]",
+  "model_type": "SVM_FP_Optimized",
+  "approach": "false_positive_optimized",
+  "dataset": "MPSD_PowerShell_Commands_Combined",
+  "feature_engineering": "TF-IDF_conservative",
+  "validation": "StratifiedKFold_5",
+  "purpose": "Malicious_PowerShell_Detection",
+  "optimization": "reduced_false_positives",
+  "status": "production_ready"
+}

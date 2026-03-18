@@ -1,0 +1,19 @@
+{
+  "model_name": "SVM (FP Optimized)",
+  "best_params": {
+    "C": 1.0,
+    "gamma": 0.001,
+    "kernel": "linear"
+  },
+  "performance_metrics": {
+    "cv_score": 0.9701352332545339,
+    "test_accuracy": 0.9709385421629347,
+    "test_precision": 0.9744318181818182,
+    "test_recall": 0.9680150517403575,
+    "test_f1": 0.9712128362435111,
+    "test_auc": 0.9961803121492678
+  },
+  "feature_count": 30000,
+  "training_samples": 8392,
+  "test_samples": 2099
+}

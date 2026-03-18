@@ -1,0 +1,19 @@
+{
+  "model_name": "Logistic Regression (FP Optimized)",
+  "best_params": {
+    "C": 0.5,
+    "penalty": "l2",
+    "solver": "lbfgs"
+  },
+  "performance_metrics": {
+    "cv_score": 0.9177518092780353,
+    "test_accuracy": 0.896551724137931,
+    "test_precision": 0.86,
+    "test_recall": 0.9684684684684685,
+    "test_f1": 0.9110169491525424,
+    "test_auc": 0.9686765569917744
+  },
+  "feature_count": 2639,
+  "training_samples": 1624,
+  "test_samples": 406
+}

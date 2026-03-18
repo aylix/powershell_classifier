@@ -1,0 +1,22 @@
+{
+  "source": {
+    "mlflow_uri": "http://10.11.9.80:5000",
+    "s3_endpoint": "http://10.11.9.80:9000",
+    "access_key": "minio_access_key",
+    "secret_key": "minio_secret_key"
+  },
+  "target": {
+    "mlflow_uri": "http://localhost:5000",
+    "s3_endpoint": "http://localhost:9000",
+    "access_key": "minio_access_key",
+    "secret_key": "minio_secret_key"
+  },
+  "experiment": {
+    "name": "PowerShell_Malicious_Detection_Combined"
+  },
+  "options": {
+    "preserve_structure": true,
+    "add_migration_tags": true,
+    "skip_failed_artifacts": true
+  }
+}
